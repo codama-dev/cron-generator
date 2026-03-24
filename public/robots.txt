@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://free-cron-generator.codama.dev/sitemap.xml

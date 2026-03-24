@@ -1,0 +1,152 @@
+{
+  "app": {
+    "title": "Cron-Ausdruck Generator",
+    "tagline": "Cron-Ausdrucke visuell erstellen und verstehen"
+  },
+  "pageHeader": {
+    "title": "Cron-Ausdruck Generator",
+    "subtitle": "Erstellen Sie Cron-Ausdrucke mit einem visuellen Editor. Sehen Sie die nachsten Ausfuhrungszeiten und lesbare Beschreibungen."
+  },
+  "tool": {
+    "minute": "Minute",
+    "hour": "Stunde",
+    "dayOfMonth": "Tag des Monats",
+    "month": "Monat",
+    "dayOfWeek": "Wochentag",
+    "every": "Jede(r/s)",
+    "specific": "Bestimmte",
+    "range": "Bereich",
+    "interval": "Intervall",
+    "from": "Von",
+    "to": "Bis",
+    "at": "um",
+    "start": "Start",
+    "expression": "Cron-Ausdruck",
+    "description": "Beschreibung",
+    "nextRuns": "Nachste 5 Ausfuhrungszeiten",
+    "presets": "Schnellvorlagen",
+    "copy": "Kopieren",
+    "copied": "Kopiert!",
+    "copiedToClipboard": "Cron-Ausdruck in die Zwischenablage kopiert",
+    "copyFailed": "Kopieren fehlgeschlagen",
+    "everyMinute": "Jede Minute",
+    "every5Minutes": "Alle 5 Minuten",
+    "everyHour": "Jede Stunde",
+    "daily": "Taglich um Mitternacht",
+    "weeklyMonday": "Jeden Montag um 9 Uhr",
+    "monthly": "Am 1. jedes Monats",
+    "weekdays": "Werktags um 8 Uhr",
+    "manualInput": "Manuelle Eingabe",
+    "manualPlaceholder": "Cron-Ausdruck eingeben (z.B. */5 * * * *)",
+    "invalidExpression": "Ungultiger Cron-Ausdruck",
+    "fieldNames": {
+      "0": "Minute",
+      "1": "Stunde",
+      "2": "Tag des Monats",
+      "3": "Monat",
+      "4": "Wochentag"
+    },
+    "descEvery": "Jede(r/s) {{field}}",
+    "descAt": "Um {{field}} {{value}}",
+    "descRange": "{{field}} {{from}} bis {{to}}",
+    "descInterval": "Alle {{step}} {{field}}",
+    "descIntervalFrom": "Alle {{step}} {{field}} ab {{start}}"
+  },
+  "theme": {
+    "toggle": "Design wechseln",
+    "light": "Hell",
+    "dark": "Dunkel",
+    "system": "System"
+  },
+  "share": {
+    "title": "Gefallt es dir? Teile es!",
+    "description": "Hilf anderen, dieses kostenlose Tool zu entdecken",
+    "message": "Schau dir diesen tollen kostenlosen Cron-Ausdruck Generator von Codama an!",
+    "button": "Teilen",
+    "whatsapp": "WhatsApp",
+    "facebook": "Facebook",
+    "x": "X (Twitter)",
+    "linkedin": "LinkedIn",
+    "email": "E-Mail",
+    "copyLink": "Link kopieren",
+    "copied": "Kopiert!",
+    "linkCopied": "Link in die Zwischenablage kopiert",
+    "copyFailed": "Link konnte nicht kopiert werden",
+    "hideAfterDownload": "Nicht mehr anzeigen",
+    "scanOrShare": "Teile es mit den Buttons unten",
+    "shareVia": "Wahle deine bevorzugte Art zu teilen",
+    "freeForever": "100% kostenlos, fur immer. Fur die Community gemacht.",
+    "cardHint": "Hilf anderen, dieses Tool zu entdecken"
+  },
+  "footer": {
+    "createdWith": "Erstellt mit",
+    "freeBy": "100% kostenlos fur die Community von",
+    "moreTools": "Weitere kostenlose Tools von Codama"
+  },
+  "language": {
+    "label": "Sprache",
+    "en": "English",
+    "de": "Deutsch",
+    "es": "Espanol",
+    "he": "עברית"
+  },
+  "nav": {
+    "menu": "Menu",
+    "home": "Startseite",
+    "about": "Uber uns",
+    "getAQuote": "Angebot einholen",
+    "openMenu": "Menu offnen",
+    "closeMenu": "Menu schliessen"
+  },
+  "about": {
+    "intro": "Diese Seite wurde vom Codama-Team erstellt. Wir sind eine Software-Agentur, die digitale Produkte entwickelt und Unternehmen beim Wachstum hilft.",
+    "hero": {
+      "title": "Wir bringen Ihre digitale Vision zum Leben. Smart, skalierbar und startbereit.",
+      "subtitle": "Wir arbeiten mit Ihnen zusammen, um massgeschneiderte Losungen zu entwickeln, die Ihrem Unternehmen helfen zu wachsen."
+    },
+    "getAQuote": "Angebot einholen",
+    "backToTool": "Zuruck zum Tool",
+    "ourServices": "Unsere Leistungen",
+    "services": {
+      "webApps": {
+        "title": "Webanwendungen",
+        "description": "Wir entwickeln massgeschneiderte Webanwendungen, die schnell, zuverlassig und benutzerfreundlich sind.",
+        "tag1": "Responsives Design",
+        "tag2": "Moderner Stack",
+        "tag3": "Hohe Leistung"
+      },
+      "mobile": {
+        "title": "Mobile Anwendungen",
+        "description": "Wir entwerfen und entwickeln mobile Apps, die zu Ihren Geschaftszielen passen.",
+        "tag1": "Nativ & Plattformubergreifend",
+        "tag2": "Intuitive UX",
+        "tag3": "Skalierbare Architektur"
+      },
+      "automation": {
+        "title": "Automatisierung & KI-Integration",
+        "description": "Wir helfen Ihnen, Zeit zu sparen und intelligenter zu arbeiten, indem wir KI-Tools und Automatisierung in Ihr Unternehmen integrieren.",
+        "tag1": "Prozessautomatisierung",
+        "tag2": "KI-Tools",
+        "tag3": "Workflow-Effizienz"
+      },
+      "dataBi": {
+        "title": "Daten & BI-Losungen",
+        "description": "Wir verwandeln Ihre Geschaftsdaten in klare, umsetzbare Erkenntnisse.",
+        "tag1": "Individuelle Dashboards",
+        "tag2": "Plattform-Integration",
+        "tag3": "Umsetzbare Erkenntnisse"
+      },
+      "businessWebsites": {
+        "title": "Unternehmenswebsites",
+        "description": "Wir erstellen moderne, leicht zu verwaltende WordPress-Websites, die grossartig aussehen und auf jedem Gerat funktionieren.",
+        "tag1": "WordPress-Experten",
+        "tag2": "Geschaftsbereit",
+        "tag3": "SEO-freundlich"
+      }
+    },
+    "whyChoose": {
+      "title": "Warum Codama wahlen",
+      "quote": "Sie kennen Ihr Unternehmen am besten. Deshalb horen wir zuerst zu und tauchen dann in Ihre Branche ein."
+    }
+  }
+}

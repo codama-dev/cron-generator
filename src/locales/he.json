@@ -1,0 +1,152 @@
+{
+  "app": {
+    "title": "Cron Expression Generator",
+    "tagline": "בנה והבן ביטויי cron בצורה ויזואלית"
+  },
+  "pageHeader": {
+    "title": "Cron Expression Generator",
+    "subtitle": "בנה ביטויי cron עם עורך ויזואלי. ראה זמני הרצה הבאים ותיאורים קריאים."
+  },
+  "tool": {
+    "minute": "דקה",
+    "hour": "שעה",
+    "dayOfMonth": "יום בחודש",
+    "month": "חודש",
+    "dayOfWeek": "יום בשבוע",
+    "every": "כל",
+    "specific": "ספציפי",
+    "range": "טווח",
+    "interval": "מרווח",
+    "from": "מ",
+    "to": "עד",
+    "at": "ב",
+    "start": "התחלה",
+    "expression": "ביטוי Cron",
+    "description": "תיאור",
+    "nextRuns": "5 ההרצות הבאות",
+    "presets": "תבניות מהירות",
+    "copy": "העתק",
+    "copied": "הועתק!",
+    "copiedToClipboard": "ביטוי cron הועתק ללוח",
+    "copyFailed": "ההעתקה נכשלה",
+    "everyMinute": "כל דקה",
+    "every5Minutes": "כל 5 דקות",
+    "everyHour": "כל שעה",
+    "daily": "יומי בחצות",
+    "weeklyMonday": "כל יום שני ב-9 בבוקר",
+    "monthly": "ב-1 לכל חודש",
+    "weekdays": "ימי חול ב-8 בבוקר",
+    "manualInput": "הזנה ידנית",
+    "manualPlaceholder": "הקלד ביטוי cron (למשל */5 * * * *)",
+    "invalidExpression": "ביטוי cron לא תקין",
+    "fieldNames": {
+      "0": "דקה",
+      "1": "שעה",
+      "2": "יום בחודש",
+      "3": "חודש",
+      "4": "יום בשבוע"
+    },
+    "descEvery": "כל {{field}}",
+    "descAt": "ב{{field}} {{value}}",
+    "descRange": "{{field}} {{from}} עד {{to}}",
+    "descInterval": "כל {{step}} {{field}}",
+    "descIntervalFrom": "כל {{step}} {{field}} החל מ-{{start}}"
+  },
+  "theme": {
+    "toggle": "החלפת ערכת נושא",
+    "light": "בהיר",
+    "dark": "כהה",
+    "system": "מערכת"
+  },
+  "share": {
+    "title": "אהבתם? שתפו!",
+    "description": "עזרו לאחרים לגלות את הכלי החינמי הזה",
+    "message": "בדקו את מחולל ביטויי ה-cron החינמי הזה מ-Codama!",
+    "button": "שיתוף",
+    "whatsapp": "WhatsApp",
+    "facebook": "Facebook",
+    "x": "X (Twitter)",
+    "linkedin": "LinkedIn",
+    "email": "אימייל",
+    "copyLink": "העתקת קישור",
+    "copied": "הועתק!",
+    "linkCopied": "הקישור הועתק ללוח",
+    "copyFailed": "לא ניתן להעתיק את הקישור",
+    "hideAfterDownload": "לא להציג שוב",
+    "scanOrShare": "שתפו באמצעות הכפתורים למטה",
+    "shareVia": "בחרו את הדרך המועדפת לשיתוף",
+    "freeForever": "100% חינם, לנצח. נוצר עבור הקהילה.",
+    "cardHint": "עזרו לאחרים לגלות את הכלי הזה"
+  },
+  "footer": {
+    "createdWith": "נוצר עם",
+    "freeBy": "100% חינם לקהילה על ידי",
+    "moreTools": "כלים חינמיים נוספים מ-Codama"
+  },
+  "language": {
+    "label": "שפה",
+    "en": "English",
+    "de": "Deutsch",
+    "es": "Espanol",
+    "he": "עברית"
+  },
+  "nav": {
+    "menu": "תפריט",
+    "home": "דף הבית",
+    "about": "אודות",
+    "getAQuote": "בקשת הצעת מחיר",
+    "openMenu": "פתיחת תפריט",
+    "closeMenu": "סגירת תפריט"
+  },
+  "about": {
+    "intro": "העמוד הזה נוצר על ידי צוות Codama. אנחנו סוכנות תוכנה שבונה מוצרים דיגיטליים ועוזרת לעסקים לצמוח.",
+    "hero": {
+      "title": "אנחנו מביאים את החזון הדיגיטלי שלכם לחיים. חכם, סקיילבילי ומוכן להשקה.",
+      "subtitle": "אנחנו עובדים איתכם כדי לבנות פתרונות מותאמים אישית שעוזרים לעסק שלכם לצמוח."
+    },
+    "getAQuote": "בקשת הצעת מחיר",
+    "backToTool": "חזרה לכלי",
+    "ourServices": "השירותים שלנו",
+    "services": {
+      "webApps": {
+        "title": "אפליקציות ווב",
+        "description": "אנחנו בונים אפליקציות ווב מותאמות אישית שהן מהירות, אמינות וידידותיות למשתמש.",
+        "tag1": "עיצוב רספונסיבי",
+        "tag2": "סטאק מודרני",
+        "tag3": "ביצועים גבוהים"
+      },
+      "mobile": {
+        "title": "אפליקציות מובייל",
+        "description": "אנחנו מעצבים ומפתחים אפליקציות מובייל שמתאימות למטרות העסקיות שלכם.",
+        "tag1": "נייטיב וקרוס-פלטפורם",
+        "tag2": "UX אינטואיטיבי",
+        "tag3": "ארכיטקטורה סקיילבילית"
+      },
+      "automation": {
+        "title": "אוטומציה ושילוב AI",
+        "description": "אנחנו עוזרים לכם לחסוך זמן ולעבוד חכם יותר עם כלי AI ואוטומציה.",
+        "tag1": "אוטומציית תהליכים",
+        "tag2": "כלי AI",
+        "tag3": "יעילות בתהליכי עבודה"
+      },
+      "dataBi": {
+        "title": "נתונים ו-BI",
+        "description": "אנחנו הופכים את הנתונים העסקיים שלכם לתובנות ברורות שניתן לפעול לפיהן.",
+        "tag1": "דשבורדים מותאמים",
+        "tag2": "אינטגרציית פלטפורמות",
+        "tag3": "תובנות אקשנביליות"
+      },
+      "businessWebsites": {
+        "title": "אתרים עסקיים",
+        "description": "אנחנו יוצרים אתרי WordPress מודרניים וקלים לניהול שנראים מעולה בכל מכשיר.",
+        "tag1": "מומחי WordPress",
+        "tag2": "מוכן לעסקים",
+        "tag3": "ידידותי ל-SEO"
+      }
+    },
+    "whyChoose": {
+      "title": "למה לבחור ב-Codama",
+      "quote": "אתם מכירים את העסק שלכם הכי טוב. לכן אנחנו מתחילים בהקשבה ואז צוללים לתעשייה שלכם."
+    }
+  }
+}
